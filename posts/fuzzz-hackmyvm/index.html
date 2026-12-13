@@ -12,7 +12,7 @@
 | ssh-hostkey: 
 |   256 b6:7b:e7:e5:b3:33:c7:ff:db:63:5d:b3:75:0d:e2:dd (ECDSA)
 | ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBMn+ANUyHwmNWHCBCNEevXEDdony9CC/L/mswWy2QPfo6dGeYVo2nr5m31TOVyka83Rip8dkEifkNqU6gWkXezQ=
-|   256 0a:ce:e5:c3🇩🇪50:9c:6d:b7:0d🇩🇪73:b8:6c:28:55 (ED25519)
+|   256 0a:ce:e5:c3:de:50:9c:6d:b7:0d:de:73:b8:6c:28:55 (ED25519)
 |_ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFKWBvhip783XnDTvLFztqGGwoe7JnTYbc6dvpjTarJg
 5555/tcp open  adb     syn-ack ttl 64 Android Debug Bridge (token auth required)
 </code></pre><p><strong>Key Findings:</strong></p><ul><li>SSH (22) is running OpenSSH 9.9.</li><li>Port 5555 hosts an Android Debug Bridge (ADB) service with token authentication required.</li></ul><h2 id=step-2-initial-access class="relative group">Step 2: Initial Access <span class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100"><a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700" style=text-decoration-line:none!important href=#step-2-initial-access aria-label=Anchor>#</a></span></h2><p>I connected to the target&rsquo;s ADB service and obtained an interactive shell.</p><pre tabindex=0><code>adb connect 192.168.56.110 5555
